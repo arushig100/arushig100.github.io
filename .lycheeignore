@@ -1,0 +1,4 @@
+# Works in browsers; GitHub's link checker rejects its certificate chain
+https?://tensorlab\.cms\.caltech\.edu/.*
+# AlgoSTEM site currently down; only linked from the hidden Activities page
+https?://(www\.)?algostem\.org/?.*
